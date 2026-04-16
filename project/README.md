@@ -2,4 +2,4 @@
 
 This project was created from local system
 
-This is created by Rani Junghare.
+This is created by Rani Junghare
